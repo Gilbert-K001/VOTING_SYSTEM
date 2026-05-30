@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help Center | SecureVote</title>
+    <link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/updates.css">
+<link rel="stylesheet" href="css/footer.css">
+<link rel="stylesheet" href="css/helpcenter.css">
+ <link rel="stylesheet" href="css/footer.css">
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+   
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo">
+                <span class="logo-text">Secure<strong>Vote</strong></span>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="activeelection.html">Active Elections</a></li>
+                    <li><a href="howitworks.html">How It Works</a></li>
+                    <li><a href="ballotslip.html">Verify Votingslip</a></li>
+                    <li><a href="helpcenter.html" class="active">Help Center</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="electionreport.html">Election report</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="login.html" class="btn btn-secondary">Log In</a>
+                <a href="register.html" class="btn btn-primary">Register to Vote</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Help Center Search Header -->
+    <section class="support-hero">
+        <div class="support-hero-content">
+            <h1>How can we help you today?</h1>
+            <p>Search our knowledge base or submit an official inquiry regarding your voting session.</p>
+            <div class="search-wrapper">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="faqSearch" placeholder="Search topics " onkeyup="filterFAQs()">
+            </div>
+        </div>
+    </section>
+
+    <!-- Support Center Workspace -->
+    <main class="support-workspace">
+        <div class="support-container">
+            
+            <!-- FAQ Section -->
+            <section class="faq-section">
+                <h2>Frequently Asked Questions</h2>
+                
+                <div class="faq-group">
+                    <div class="faq-item">
+                        <button class="faq-trigger" onclick="toggleAccordion(this)">
+                            <span>Is my cast vote completely anonymous?</span>
+                            <span class="arrow">▼</span>
+                        </button>
+                        <div class="faq-content">
+                            <p>Yes. Our architecture cryptographically separates your voter identity from your cast choices. The system generates a randomized cryptographic reference hash that records your selections without tracking your personal profile details.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-trigger" onclick="toggleAccordion(this)">
+                            <span>Where do I find my unique Ballot Reference ID?</span>
+                            <span class="arrow">▼</span>
+                        </button>
+                        <div class="faq-content">
+                            <p>Your unique Ballot ID is displayed explicitly on screen immediately after clicking the final "Cast Ballot" action. You can copy, download, or scan the reference string to verify its presence inside the ledger ledger anytime.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-trigger" onclick="toggleAccordion(this)">
+                            <span>What should I do if my student registration data is invalid?</span>
+                            <span class="arrow">▼</span>
+                        </button>
+                        <div class="faq-content">
+                            <p>If the validation terminal rejects your credentials, verify that your ID format matches the official Bulinga TSS records. If the problem persists, please submit a support desk ticket using the form on this page or contact the school registry desk directly.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Ticket Desk Form Panel -->
+            <section class="ticket-section">
+                <div class="ticket-panel">
+                    <h3>Submit a Support Ticket</h3>
+                    <p class="panel-desc">Can't find what you need? File a direct service request ticket to the system administration panel.</p>
+                    
+                    <form id="ticketForm" onsubmit="handleTicketSubmission(event)">
+                        <div class="form-row">
+                            <label for="ticketName">Full Name</label>
+                            <input type="text" id="ticketName" placeholder="Enter your full name" required>
+                        </div>
+                        
+                        <div class="form-row">
+                            <label for="ticketEmail">School Email Address</label>
+                            <input type="email" id="ticketEmail" placeholder="Email address" required>
+                        </div>
+
+                        <div class="form-row">
+                            <label for="ticketCategory">Issue Category</label>
+                            <select id="ticketCategory" required>
+                                <option value="" disabled selected>Select classification</option>
+                                <option value="registration">Registration Errors</option>
+                                <option value="ballot">Ballot Slip / Verification Issues</option>
+                                <option value="system">System Interface Glitches</option>
+                            </select>
+                        </div>
+
+                        <div class="form-row">
+                            <label for="ticketMessage">Detailed Explanation</label>
+                            <textarea id="ticketMessage" rows="4" placeholder="Describe your issue..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-submit-ticket">Submit Inquiry Ticket</button>
+                    </form>
+
+                    <!-- Success State Notice Container -->
+                    <div id="ticketSuccess" class="success-message display-none">
+                        <span class="success-icon">✓</span>
+                        <h4>Ticket Submitted</h4>
+                        <p>Your support identifier reference code is <strong id="ticketId">Support identifier</strong>. Our technical support team will evaluate your case file shortly.</p>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+<footer class="footer">
+
+<div class="footer-container">
+
+<div class="footer-section">
+<h3>About Us</h3>
+<p>
+SecureVote is a digital<br> voting system<br> that ensures fair,<br> transparent,
+and secure student elections.
+</p>
+</div>
+
+<div class="footer-section">
+<h3>Quick Links</h3>
+<a href="home.html">Home</a>
+<a href="activeelection.html">Active Election</a>
+<a href="howitworks.html">How it Works</a>
+<a href="helpcenter.html">Help Center</a>
+</div>
+
+<div class="footer-section">
+<h3>Contact</h3>
+<p>Email: info@securevote.com</p>
+<p>Phone: +250 7XX XXX XXX</p>
+<p>Location: Rwanda</p>
+</div>
+
+<!-- SOCIAL ICONS FIXED -->
+<div class="footer-section">
+<h3>Follow Us</h3>
+
+<div class="social-icons">
+    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+</div>
+
+</div>
+
+</div>
+
+<div class="footer-bottom">
+<p>© 2026 SecureVote. All Rights Reserved.</p>
+</div>
+
+</footer>
+
+    <!-- Interactive Client-side Script -->
+    <script>
+        // Toggle Accordion Menus Smoothly
+        function toggleAccordion(element) {
+            const faqItem = element.parentElement;
+            const isOpen = faqItem.classList.contains('open');
+            
+            document.querySelectorAll('.faq-item').forEach(item => item.classList.remove('open'));
+            
+            if (!isOpen) {
+                faqItem.classList.add('open');
+            }
+        }
+
+        // Live Knowledgebase Client Filter
+        function filterFAQs() {
+            const query = document.getElementById('faqSearch').value.toLowerCase();
+            const faqItems = document.querySelectorAll('.faq-item');
+            
+            faqItems.forEach(item => {
+                const text = item.textContent.toLowerCase();
+                item.style.display = text.includes(query) ? "block" : "none";
+            });
+        }
+
+        // Mock Submission Handler UI Sequence
+        function handleTicketSubmission(event) {
+            event.preventDefault();
+            document.getElementById('ticketForm').style.display = 'none';
+            
+            const ticketIdNode = document.getElementById('ticketId');
+            const randomId = "SV-" + Math.floor(1000 + Math.random() * 9000);
+            ticketIdNode.innerText = "#" + randomId;
+            
+            const successPanel = document.getElementById('ticketSuccess');
+            successPanel.classList.remove('display-none');
+            successPanel.classList.add('fade-in-up');
+        }
+    </script>
+</body>
+</html>

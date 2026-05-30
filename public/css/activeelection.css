@@ -1,0 +1,265 @@
+/* Color Palette Sync */
+:root {
+    --bg-dark: #0f172a;
+    --card-dark: #1f2937;
+    --header-dark: #111827;
+    --accent-blue: #2563eb;
+    --accent-green: #22c55e;
+    --text-white: #ffffff;
+    --text-gray: #9ca3af;
+}
+
+body {background-image: url("https://images.unsplash.com/photo-1557683316-973673baf926?auto=format&fit=crop&w=1920&q=80");
+    
+    font-family: system-ui, -apple-system, sans-serif;
+    color: var(--text-white);
+    margin: 0;
+}
+.nav-menu a:hover,
+.nav-menu a.active{
+    color:#2563eb;
+}
+.election-wrapper {
+    padding: 50px 5px;
+    min-height: 80vh;
+   background-image: url("https://images.unsplash.com/photo-1557683316-973673baf926?auto=format&fit=crop&w=1920&q=80");
+}
+
+.election-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Election Main Header Card */
+.election-card {
+    background: var(--bg-dark);
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    margin-bottom: 30px;
+    border: 1px solid #1e293b;
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.live-badge {
+    background: #ef4444;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    animation: pulse 2s infinite;
+}
+
+.election-desc {
+    color: var(--text-gray);
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Navigation Tabs */
+.position-tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #1e293b;
+    padding-bottom: 10px;
+}
+
+.tab-btn {
+    background: transparent;
+    border: none;
+    color: var(--text-gray);
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.tab-btn:hover {
+    color: var(--text-white);
+    background: var(--header-dark);
+}
+
+.tab-btn.active {
+    color: var(--text-white);
+    background: var(--accent-blue);
+}
+
+/* Candidate Visibility Toggle */
+.position-content {
+    display: none;
+}
+
+.position-content.active {
+    display: block;
+}
+
+/* Candidates Card Grid Structure */
+.candidates-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+/* Radio Choice Input Styling Manipulation */
+.candidate-card input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.candidate-card {
+    cursor: pointer;
+    position: relative;
+}
+
+.card-content {
+    background: var(--card-dark);
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.candidate-card:hover .card-content {
+    transform: translateY(-5px);
+    border-color: #374151;
+}
+
+/* Selected state via hidden radio */
+.candidate-card input[type="radio"]:checked + .card-content {
+    border-color: var(--accent-green);
+    background: #111c2a;
+}
+
+/* Candidate Metadata Styles */
+.avatar {
+    width: 70px;
+    height: 70px;
+    background: #374151;
+    border-radius: 50%;
+    margin: 0 auto 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 20px;
+    color: var(--text-white);
+}
+
+.candidate-card input[type="radio"]:checked + .card-content .avatar {
+    background: var(--accent-green);
+}
+
+.motto {
+    font-style: italic;
+    color: var(--text-gray);
+    font-size: 14px;
+    margin: 10px 0 20px;
+}
+
+.select-indicator {
+    display: inline-block;
+    padding: 6px 20px;
+    background: #374151;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.candidate-card input[type="radio"]:checked + .card-content .select-indicator {
+    background: var(--accent-green);
+    color: #000;
+    content: "✓ Selected";
+}
+
+/* Ballot Submission Form Block */
+.submission-card {
+    background: var(--bg-dark);
+    border-radius: 15px;
+    padding: 30px;
+    border: 1px solid #1e293b;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.submission-card h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.submission-card p {
+    color: var(--text-gray);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    font-size: 14px;
+    color: var(--text-gray);
+}
+
+.form-group input {
+    background: var(--card-dark);
+    border: 1px solid #374151;
+    padding: 12px;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: var(--accent-blue);
+}
+
+.btn-submit-ballot {
+    width: 100%;
+    background: var(--accent-blue);
+    color: white;
+    border: none;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-submit-ballot:hover {
+    background: #1d4ed8;
+}
+
+/* Shared Components Sync */
+.voter-welcome {
+    margin-right: 15px;
+    color: var(--text-gray);
+    font-size: 14px;
+}
+
+@keyframes pulse {
+    0% { opacity: 0.6; }
+    50% { opacity: 1; }
+    100% { opacity: 0.6; }
+}

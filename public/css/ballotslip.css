@@ -1,0 +1,384 @@
+
+.verify-hero {
+    background: white;
+    min-height: calc(100vh - 80px - 250px); 
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.verify-container {
+    width: 100%;
+    max-width: 1100px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: start;
+}
+
+
+.verification-panel {
+    background: #0f172a;
+    border-radius: 15px;
+    padding: 40px;
+    border: 1px solid #1e293b;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.verification-panel h2 {
+    color: #ffffff;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+.nav-menu a{
+    text-decoration:none;
+    color:#4b5563;
+    font-weight:500;
+    font-size:15px;
+    transition:0.2s;
+}
+.header-actions{
+    display:flex;
+    gap:12px;
+}
+
+.panel-subtitle {
+    color: #94a3b8;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    color: #cbd5e1;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.input-group input {
+    background: #1e293b;
+    border: 2px solid #334155;
+    color: #ffffff;
+    padding: 14px 16px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: monospace;
+    transition: all 0.3s ease;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 10px rgba(59, 130, 246, 0.25);
+}
+
+.btn-verify-primary {
+    width: 100%;
+    background: #2563eb;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.btn-verify-primary:hover {
+    background: #1d4ed8;
+}
+
+.security-notice {
+    display: flex;
+    gap: 12px;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #1e293b;
+    align-items: center;
+}
+
+.lock-icon {
+    font-size: 20px;
+}
+
+.security-notice p {
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+/* Right Side: Receipt Visualization Output Wrapper */
+.receipt-panel {
+    background: #111827;
+    border-radius: 15px;
+    min-height: 450px;
+    border: 2px dashed #1e293b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Empty State Styling Elements */
+.receipt-placeholder {
+    text-align: center;
+    padding: 40px;
+}
+
+.placeholder-graphic {
+    font-size: 48px;
+    margin-bottom: 16px;
+    opacity: 0.4;
+}
+
+.receipt-placeholder h3 {
+    color: #94a3b8;
+    margin-bottom: 8px;
+}
+h1, h2, h3 {
+    color: #ffffff;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* MAIN PAGE TITLE (Verify Your Ballot) */
+.verification-panel h2 {
+    font-size: 28px;
+    background: linear-gradient(90deg, #38bdf8, #22c55e);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Right side receipt heading */
+.ballot-header h3 {
+    color: #38bdf8;
+}
+
+/* subtitles */
+.panel-subtitle {
+    color: #cbd5e1;
+}
+
+/* section headings inside ballot */
+.selection-box h4 {
+    color: #22c55e;
+}
+.receipt-placeholder p {
+    color: #64748b;
+    font-size: 13px;
+    max-width: 300px;
+    line-height: 1.5;
+}
+
+/* Populated Ticket Design View Structure */
+.ballot-card {
+    background: #ffffff;
+    color: #0f172a;
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+    overflow: hidden;
+}
+
+.ballot-header {
+    background: #f8fafc;
+    padding: 24px;
+    border-bottom: 2px dashed #e2e8f0;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.badge {
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.success-badge {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.timestamp {
+    font-size: 12px;
+    color: #64748b;
+}
+
+.ballot-header h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.ballot-body {
+    padding: 24px;
+}
+
+.meta-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.meta-label {
+    color: #64748b;
+}
+
+.meta-value {
+    font-weight: 600;
+}
+
+.hash-text {
+    font-family: monospace;
+    background: #f1f5f9;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.green-text {
+    color: #16a34a;
+}
+
+.divider {
+    border: none;
+    border-top: 1px solid #e2e8f0;
+    margin: 20px 0;
+}
+
+.selection-box h4 {
+    font-size: 13px;
+    text-transform: uppercase;
+    color: #64748b;
+    letter-spacing: 0.5px;
+    margin-bottom: 12px;
+}
+
+.vote-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #f1f5f9;
+    font-size: 14px;
+}
+
+.vote-item:last-child {
+    border-bottom: none;
+}
+
+.position {
+    color: #475569;
+}
+
+.candidate-name {
+    color: #0f172a;
+}
+
+/* Card Bottom Metadata & Printing Elements */
+.ballot-footer {
+    background: #f8fafc;
+    padding: 20px 24px;
+    border-top: 1px solid #e2e8f0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.qr-placeholder-container {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.mock-qr {
+    width: 50px;
+    height: 50px;
+    background: #0f172a;
+    padding: 4px;
+    border-radius: 4px;
+}
+
+.qr-block {
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient(45deg, #fff 25%, transparent 25%), 
+                      linear-gradient(-45deg, #fff 25%, transparent 25%), 
+                      linear-gradient(45deg, transparent 75%, #fff 75%), 
+                      linear-gradient(-45deg, transparent 75%, #fff 75%);
+    background-size: 10px 10px;
+    background-position: 0 0, 0 5px, 5px -5px, -5px 0px;
+}
+
+.crypto-note {
+    font-size: 11px;
+    font-weight: bold;
+    color: #475569;
+}
+
+.block-hash {
+    font-size: 12px;
+    font-family: monospace;
+    color: #94a3b8;
+}
+
+.btn-print {
+    background: transparent;
+    border: 1px solid #cbd5e1;
+    padding: 10px;
+    border-radius: 6px;
+    color: #475569;
+    font-weight: 600;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-print:hover {
+    background: #f1f5f9;
+    color: #0f172a;
+}
+
+/* Visibility Framework Tool Utility Classes */
+.display-none {
+    display: none !important;
+}
+
+.fade-in-up {
+    animation: fadeInUp 0.4s ease forwards;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Adaptive Viewport Layout Changes */
+@media (max-width: 850px) {
+    .verify-container {
+        grid-template-columns: 1fr;
+    }
+}

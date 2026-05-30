@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Upload</title>
+
+    <style>
+        body{
+            font-family:Arial;
+            background:#f4f6f9;
+            padding:40px;
+        }
+
+        .container{
+            max-width:600px;
+            margin:auto;
+            background:white;
+            padding:30px;
+            border-radius:10px;
+        }
+
+        input, textarea{
+            width:100%;
+            padding:12px;
+            margin:10px 0;
+        }
+
+        button{
+            background:#2563eb;
+            color:white;
+            border:none;
+            padding:12px 20px;
+            cursor:pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Upload Latest Update</h2>
+
+    <form action="/add-update" method="POST" enctype="multipart/form-data">
+
+        <input type="text" name="title" placeholder="Update title" required>
+
+        <textarea name="description" placeholder="Update description" required></textarea>
+
+        <input type="file" name="image" required>
+
+        <button type="submit">Upload Update</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>

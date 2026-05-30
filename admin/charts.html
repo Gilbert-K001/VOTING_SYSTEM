@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Charts</title>
+<link rel="stylesheet" href="css/admin.css">
+<link rel="stylesheet" href="css/dashboard.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<h2>Election Charts</h2>
+
+<canvas id="votesChart"></canvas>
+
+<script>
+const ctx =
+document.getElementById('votesChart');
+
+new Chart(ctx,{
+type:'bar',
+data:{
+labels:['A','B','C'],
+datasets:[{
+label:'Votes',
+data:[1200,900,500]
+}]
+}
+});
+</script>
+
+</body>
+</html>

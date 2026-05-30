@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Active Election - SecureVote</title>
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/activeelection.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/howitworks.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo">
+                <span class="logo-text">Secure<strong>Vote</strong></span>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="activeelection.html" class="active">Active Elections</a></li>
+                    <li><a href="howitworks.html">How It Works</a></li>
+                    <li><a href="ballotslip.html">Verify Votingslip</a></li>
+                    <li><a href="helpcenter.html">Help Center</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="electionreport.html">Election report</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <span class="voter-welcome">Welcome, Voter</span>
+                <a href="home.html" class="btn btn-secondary">Log Out</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Active Election Wrapper -->
+    <main class="election-wrapper">
+        <div class="election-container">
+            
+            <!-- Step 1: Active Election Details Card -->
+            <section class="election-card">
+                <div class="card-header">
+                    <span class="live-badge">● LIVE</span>
+                    <h2>Bulinga TSS Student Council Election 2026</h2>
+                </div>
+                <p class="election-desc">Select one position at a time from the tabs below to choose your candidate. You can only choose one candidate per position.</p>
+            </section>
+
+            <!-- Step 2: Position Navigation Tabs -->
+            <nav class="position-tabs">
+                <button class="tab-btn active" data-position="president">Guild President</button>
+                <button class="tab-btn" data-position="vice-president">Vice President</button>
+                <button class="tab-btn" data-position="treasurer">Treasurer</button>
+            </nav>
+
+            <!-- Step 3: Candidates View & Selection Form -->
+            <form id="votingForm" class="voting-form">
+                
+                <!-- President Section -->
+                <div id="president" class="position-content active">
+                    <div class="candidates-grid">
+                        <label class="candidate-card">
+                            <input type="radio" name="president_candidate" value="cand_1" required>
+                            <div class="card-content">
+                                <div class="avatar">JM</div>
+                                <h3>John Mugisha</h3>
+                                <p class="motto">"Innovation & Progress"</p>
+                                <span class="select-indicator">Select</span>
+                            </div>
+                        </label>
+                        <label class="candidate-card">
+                            <input type="radio" name="president_candidate" value="cand_2">
+                            <div class="card-content">
+                                <div class="avatar">AU</div>
+                                <h3>Aline Uwase</h3>
+                                <p class="motto">"Unity & Student Welfare"</p>
+                                <span class="select-indicator">Select</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Vice President Section (Hidden until tab clicked) -->
+                <div id="vice-president" class="position-content">
+                    <div class="candidates-grid">
+                        <label class="candidate-card">
+                            <input type="radio" name="vp_candidate" value="cand_3">
+                            <div class="card-content">
+                                <div class="avatar">EK</div>
+                                <h3>Eric Kwizera</h3>
+                                <p class="motto">"Transparency First"</p>
+                                <span class="select-indicator">Select</span>
+                            </div>
+                        </label>
+                        <label class="candidate-card">
+                            <input type="radio" name="vp_candidate" value="cand_4">
+                            <div class="card-content">
+                                <div class="avatar">DI</div>
+                                <h3>Divine Ishimwe</h3>
+                                <p class="motto">"Action Over Words"</p>
+                                <span class="select-indicator">Select</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Treasurer Section (Hidden until tab clicked) -->
+                <div id="treasurer" class="position-content">
+                    <div class="candidates-grid">
+                        <label class="candidate-card">
+                            <input type="radio" name="treasurer_candidate" value="cand_5">
+                            <div class="card-content">
+                                <div class="avatar">RN</div>
+                                <h3>Rene Nshuti</h3>
+                                <p class="motto">"Accountable & Secure"</p>
+                                <span class="select-indicator">Select</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Step 4: Submission Form (Verification details) -->
+                <section class="submission-card">
+                    <h3>Confirm & Submit Ballot</h3>
+                    <p>Enter your student credentials to authorize your choices securely.</p>
+                    <div class="form-group">
+                        <label for="studentId">Student ID Card Number</label>
+                        <input type="text" id="studentId" name="studentId" placeholder="Enter Card Number" required>
+                    </div>
+                    <button type="submit" class="btn-submit-ballot">Cast My Vote Securely</button>
+                </section>
+
+            </form>
+        </div>
+    </main>
+
+   <footer class="footer">
+
+<div class="footer-container">
+
+<div class="footer-section">
+<h3>About Us</h3>
+<p>
+SecureVote is a digital<br> voting system<br> that ensures fair,<br> transparent,
+and secure student elections.
+</p>
+</div>
+
+<div class="footer-section">
+<h3>Quick Links</h3>
+<a href="home.html">Home</a>
+<a href="activeelection.html">Active Election</a>
+<a href="howitworks.html">How it Works</a>
+<a href="helpcenter.html">Help Center</a>
+</div>
+
+<div class="footer-section">
+<h3>Contact</h3>
+<p>Email: info@securevote.com</p>
+<p>Phone: +250 7XX XXX XXX</p>
+<p>Location: Rwanda</p>
+</div>
+
+<!-- SOCIAL ICONS FIXED -->
+<div class="footer-section">
+<h3>Follow Us</h3>
+
+<div class="social-icons">
+    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+</div>
+
+</div>
+
+</div>
+
+<div class="footer-bottom">
+<p>© 2026 SecureVote. All Rights Reserved.</p>
+</div>
+
+</footer>
+
+    <!-- Client-side Interaction Handling -->
+    <script>
+        // Tab switching logic for positions
+        const tabs = document.querySelectorAll('.tab-btn');
+        const contents = document.querySelectorAll('.position-content');
+
+        tabs.forEach(tab => {
+            tab.addEventListener('click', (e) => {
+                e.preventDefault();
+                tabs.forEach(t => t.classList.remove('active'));
+                contents.forEach(c => c.classList.remove('active'));
+
+                tab.classList.add('active');
+                const targetId = tab.getAttribute('data-position');
+                document.getElementById(targetId).classList.add('active');
+            });
+        });
+
+        // Form submission handling for future Node.js integration
+        document.getElementById('votingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Build payload to send to Node.js backend route
+            const formData = {
+                president: document.querySelector('input[name="president_candidate"]:checked')?.value,
+                vicePresident: document.querySelector('input[name="vp_candidate"]:checked')?.value,
+                treasurer: document.querySelector('input[name="treasurer_candidate"]:checked')?.value,
+                studentId: document.getElementById('studentId').value
+            };
+
+            console.log('Sending voting data to Node.js backend API...', formData);
+            alert('Ballot submitted successfully! Processing validation...');
+        });
+    </script>
+</body>
+</html>

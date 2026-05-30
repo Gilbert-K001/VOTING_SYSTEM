@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SecureVote</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/updates.css">
+<link rel="stylesheet" href="css/footer.css">
+
+<style>
+.hero-image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+body{
+    background-image: url("https://images.unsplash.com/photo-1557683316-973673baf926?auto=format&fit=crop&w=1920&q=80");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.dashboard {
+    width: 100%;
+    max-width: 500px;
+    background: #0f172a;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.dashboard-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px;
+    background: #111827;
+    color: white;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.red { background: #ef4444; }
+.yellow { background: #facc15; }
+.green { background: #22c55e; }
+
+.title {
+    margin-left: 10px;
+    font-size: 14px;
+}
+
+.dashboard-body {
+    padding: 20px;
+}
+
+.chart {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    height: 150px;
+    margin-bottom: 20px;
+}
+
+.bar {
+    width: 12%;
+    background: linear-gradient(to top, #d6dadf, #e0e3e6);
+    height: var(--h);
+    border-radius: 6px;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-between;
+}
+
+.card {
+    background: #1f2937;
+    padding: 15px;
+    border-radius: 10px;
+    width: 48%;
+    text-align: center;
+    color: white;
+}
+
+
+.social-icons {
+    display: flex;
+    gap: 12px;
+    
+}
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap; /* important for small screens */
+    gap: 20px;
+    padding: 40px;
+}
+
+/* each column */
+.footer-section {
+    flex: 1;
+    min-width: 200px;
+}
+
+/* footer background (optional if not in css file) */
+.footer {
+    background: #0f172a;
+    color: white;
+}
+
+/* bottom part */
+.footer-bottom {
+    text-align: center;
+    padding: 15px;
+    background: #111827;
+}
+.social-icons a {
+    color: white;
+    font-size: 20px;
+    background: #1f2937;
+    padding: 10px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+.social-icons a:hover {
+    background: #22c55e;
+    transform: scale(1.1);
+}
+</style>
+
+</head>
+
+<body>
+
+
+<header class="main-header">
+<div class="header-container">
+
+<div class="logo">
+<span class="logo-text">Secure<strong>Vote</strong></span>
+</div>
+
+<nav class="nav-menu">
+<ul>
+<li><a href="home.html" class="active">Home</a></li>
+<li><a href="activeelection.html">Active Elections</a></li>
+<li><a href="howitworks.html">How It Works</a></li>
+<li><a href="ballotslip.html">Verify Votingslip</a></li>
+<li><a href="helpcenter.html">Help Center</a></li>
+
+<li><a href="contact.html">Contact Us</a></li>
+<li><a href="electionreport.html">Election report</a></li>
+</ul>
+</nav>
+
+<div class="header-actions">
+<a href="login.html" class="btn btn-secondary">Log In</a>
+<a href="register.html" class="btn btn-primary">Register to Vote</a>
+</div>
+
+</div>
+</header>
+
+
+<section class="welcome-hero">
+
+<div class="welcome-container">
+
+<div class="hero-content">
+
+<h1>The Future of Secure, Transparent Voting</h1>
+
+<p>
+Cast your ballot remotely with absolute peace of mind.
+Our system guarantees your vote is anonymous and secure.
+</p>
+
+<div class="hero-actions">
+<a href="register.html" class="btn-hero-primary">Get Started Now</a>
+
+</div>
+
+</div>
+
+
+<div class="hero-image-container">
+
+
+<img src="" alt="">
+
+
+
+</div>
+
+
+</div>
+
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+<div class="footer-container">
+
+<div class="footer-section">
+<h3>About Us</h3>
+<p>
+SecureVote is a digital<br> voting system<br> that ensures fair,<br> transparent,
+and secure student elections.
+</p>
+</div>
+
+<div class="footer-section">
+<h3>Quick Links</h3>
+<a href="home.html">Home</a>
+<a href="activeelection.html">Active Election</a>
+<a href="howitworks.html">How it Works</a>
+<a href="helpcenter.html">Help Center</a>
+</div>
+
+<div class="footer-section">
+<h3>Contact</h3>
+<p>Email: info@securevote.com</p>
+<p>Phone: +250 795077442</p>
+<p>Location: Rwanda</p>
+</div>
+
+<!-- SOCIAL ICONS FIXED -->
+<div class="footer-section">
+<h3>Follow Us</h3>
+
+<div class="social-icons">
+    <a href="https://github.com/aime2025u/portfolio1"><i class="fa-brands fa-facebook"></i></a>
+    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+</div>
+
+</div>
+
+</div>
+
+<div class="footer-bottom">
+<p>© 2026 SecureVote. All Rights Reserved.</p>
+</div>
+
+</footer>
+
+</body>
+</html>

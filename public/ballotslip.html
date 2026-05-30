@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verify Ballot Slip | SecureVote</title>
+    
+   <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/howitworks.css">
+    <link rel="stylesheet" href="css/ballotslip.css">
+     <link rel="stylesheet" href="css/footer.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo">
+                <span class="logo-text">Secure<strong>Vote</strong></span>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="activeelection.html">Active Elections</a></li>
+                    <li><a href="howitworks.html">How It Works</a></li>
+                    <li><a href="ballotslip.html" class="active">Verify Votingslip</a></li>
+                    <li><a href="helpcenter.html">Help Center</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="electionreport.html">Election report</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="login.html" class="btn btn-secondary">Log In</a>
+                <a href="register.html" class="btn btn-primary">Register to Vote</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Verification Workspace Container -->
+    <section class="verify-hero">
+        <div class="verify-container">
+            
+            <!-- Left Side: Form Input Area -->
+            <div class="verification-panel">
+                <h2>Verify Your Ballot</h2>
+                <p class="panel-subtitle">Enter your anonymous cryptographic ballot reference number to confirm your selection was successfully cast and counted in the database ecosystem.</p>
+                
+                <form id="verifyForm" onsubmit="handleVerification(event)">
+                    <div class="input-group">
+                        <label for="ballotId">Ballot ID / Transaction Hash</label>
+                        <input type="text" id="ballotId" placeholder="Enter ballot reference" required autocomplete="off">
+                    </div>
+                    <button type="submit" class="btn-verify-primary">Query Ballot Ledger</button>
+                </form>
+
+                <div class="security-notice">
+                    
+                    <p>To preserve total privacy, no personal identifying details or biometric metrics are linked to this hash ledger sequence.</p>
+                </div>
+            </div>
+
+            <!-- Right Side: Dynamic Ballot Display Layout -->
+            <div class="receipt-panel">
+                
+                <!-- Initial Empty State Placeholder View -->
+                <div id="receiptPlaceholder" class="receipt-placeholder">
+                    <div class="placeholder-graphic">📋</div>
+                    <h3>Awaiting Verification</h3>
+                    <p>Input a valid ballot hash sequence on the left panel to securely display your server receipt metadata node.</p>
+                </div>
+
+                <!-- Hidden Target Ballot Card Element (Revealed by JavaScript) -->
+                <div id="ballotSlipCard" class="ballot-card display-none">
+                    <div class="ballot-header">
+                        <div class="header-top">
+                            <span class="badge success-badge">Verified Secure</span>
+                            <span class="timestamp" id="lblTimestamp">2026-05-27 08:45 UTC</span>
+                        </div>
+                        <h3 id="lblElectionName">2026 Student Government Council Election</h3>
+                    </div>
+                    
+                    <div class="ballot-body">
+                        <div class="meta-row">
+                            <span class="meta-label">Ballot Reference:</span>
+                            <span class="meta-value hash-text" id="lblBallotId">--</span>
+                        </div>
+                        <div class="meta-row">
+                            <span class="meta-label">Status:</span>
+                            <span class="meta-value green-text">● Audited & Counted</span>
+                        </div>
+                        
+                        <hr class="divider">
+                        
+                        <div class="selection-box">
+                            <h4>Your Cast Selections:</h4>
+                            <div class="vote-item">
+                                <span class="position">Guild President:</span>
+                                <strong class="candidate-name" id="lblPresident">John Doe (Group A)</strong>
+                            </div>
+                            <div class="vote-item">
+                                <span class="position">Vice President:</span>
+                                <strong class="candidate-name" id="lblVicePresident">Jane Smith (Group B)</strong>
+                            </div>
+                            <div class="vote-item">
+                                <span class="position">General Secretary:</span>
+                                <strong class="candidate-name" id="lblSecretary">Alex Kagame (Independent)</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ballot-footer">
+                        <div class="qr-placeholder-container">
+                            <div class="mock-qr">
+                                <div class="qr-block"></div>
+                            </div>
+                            <div class="qr-info">
+                                <p class="crypto-note">Cryptographic Proof Seal</p>
+                                <span class="block-hash" id="lblBlockHash">SHA256: 8f92j...7d21a</span>
+                            </div>
+                        </div>
+                        <button class="btn-print" onclick="window.print()">🖨️ Print Official Receipt</button>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+
+<div class="footer-container">
+
+<div class="footer-section">
+<h3>About Us</h3>
+<p>
+SecureVote is a digital<br> voting system<br> that ensures fair,<br> transparent,
+and secure student elections.
+</p>
+</div>
+
+<div class="footer-section">
+<h3>Quick Links</h3>
+<a href="home.html">Home</a>
+<a href="activeelection.html">Active Election</a>
+<a href="howitworks.html">How it Works</a>
+<a href="helpcenter.html">Help Center</a>
+</div>
+
+<div class="footer-section">
+<h3>Contact</h3>
+<p>Email: info@securevote.com</p>
+<p>Phone: +250 7XX XXX XXX</p>
+<p>Location: Rwanda</p>
+</div>
+
+<!-- SOCIAL ICONS FIXED -->
+<div class="footer-section">
+<h3>Follow Us</h3>
+
+<div class="social-icons">
+    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+</div>
+
+</div>
+
+</div>
+
+<div class="footer-bottom">
+<p>© 2026 SecureVote. All Rights Reserved.</p>
+</div>
+
+</footer>
+    <script>
+        function handleVerification(event) {
+            event.preventDefault();
+            
+            const ballotInput = document.getElementById('ballotId').value.trim();
+            const placeholder = document.getElementById('receiptPlaceholder');
+            const slipCard = document.getElementById('ballotSlipCard');
+            
+            // UI elements update nodes
+            const lblBallotId = document.getElementById('lblBallotId');
+            const lblBlockHash = document.getElementById('lblBlockHash');
+            
+            if(ballotInput === "") return;
+
+            // Mock Data Generator for Frontend Processing Simulation
+            lblBallotId.innerText = ballotInput.toUpperCase();
+            lblBlockHash.innerText = "SHA256: " + Math.random().toString(16).substr(2, 8) + "..." + Math.random().toString(16).substr(2, 5);
+            
+            // Toggle Visual States
+            placeholder.classList.add('display-none');
+            slipCard.classList.remove('display-none');
+            slipCard.classList.add('fade-in-up');
+        }
+    </script>
+</body>
+</html>
